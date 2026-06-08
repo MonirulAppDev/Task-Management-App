@@ -1,0 +1,40 @@
+#!/bin/sh
+
+# ---------------------------------------------------------
+# Git Pre-Commit Hook for Studio Dhaka App
+# ---------------------------------------------------------
+
+# 1. Verify Code Formatting Protocol
+echo "🔍 Checking code formatting..."
+dart format --output=none --set-exit-if-changed .
+FORMAT_RESULT=$?
+
+if [ $FORMAT_RESULT -ne 0 ]; then
+  echo "❌ Git commit blocked! Some files are not formatted."
+  echo "💡 Please run 'dart format .' to format your code before committing."
+  exit $FORMAT_RESULT
+fi
+echo "✅ Formatting check passed!"
+
+# 2. Verify Clean Architecture and Folder Structure Protocol
+echo "🔍 Verifying clean architecture rules..."
+dart run tool/verify_architecture.dart
+ARCH_RESULT=$?
+
+if [ $ARCH_RESULT -ne 0 ]; then
+  echo "❌ Git commit blocked! Architecture or folder structure rule violation found."
+  exit $ARCH_RESULT
+fi
+
+# 3. Run Static Analysis (only fail on warnings and errors)
+echo "🔍 Running static analysis..."
+flutter analyze --no-fatal-infos
+ANALYZE_RESULT=$?
+
+if [ $ANALYZE_RESULT -ne 0 ]; then
+  echo "❌ Git commit blocked! Please fix the lint errors/warnings above before committing."
+  exit $ANALYZE_RESULT
+fi
+
+echo "✅ All protocols passed! Committing changes..."
+exit 0

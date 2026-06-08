@@ -1,0 +1,30 @@
+[
+  {
+    "icon": "chat",
+    "iconColor": "FFD97706",
+    "iconBgColor": "FFFEF3C7",
+    "title": "Commented on \"Childcare wing layout\"",
+    "subtitle": "Mirpur Community Center - 10w ago"
+  },
+  {
+    "icon": "add",
+    "iconColor": "FF6366F1",
+    "iconBgColor": "FFE0E7FF",
+    "title": "Added a member to a project",
+    "subtitle": "Mirpur Community Center - 10w ago"
+  },
+  {
+    "icon": "add",
+    "iconColor": "FF059669",
+    "iconBgColor": "FFD1FAE5",
+    "title": "Created \"Budget estimation\"",
+    "subtitle": "Mirpur Community Center - 10w ago"
+  },
+  {
+    "icon": "add",
+    "iconColor": "FF6366F1",
+    "iconBgColor": "FFE0E7FF",
+    "title": "Moved \"Stakeholder requirements gathering\" to Done",
+    "subtitle": "Mirpur Community Center - 11w ago"
+  }
+]

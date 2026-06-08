@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Parking layout optimization",
+    "subtitle": "Gulshan Tower Complex",
+    "tags": ["architectural"],
+    "status": "In Progress",
+    "statusColorHex": "#42A5F5"
+  },
+  {
+    "title": "Elevator shaft design",
+    "subtitle": "Gulshan Tower Complex",
+    "tags": ["structural", "mechanical"],
+    "status": "In Review",
+    "statusColorHex": "#FFA726"
+  },
+  {
+    "title": "Waterproofing plan",
+    "subtitle": "Dhaka Waterfront Pavilion",
+    "tags": ["structural", "materials"],
+    "status": "Backlog",
+    "statusColorHex": "#EC407A"
+  }
+]

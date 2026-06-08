@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Gulshan Tower Complex",
+    "initials": "GD",
+    "status": "Active",
+    "totalTasks": 10,
+    "percentage": 40,
+    "backlog": 1,
+    "inProgress": 3,
+    "review": 2,
+    "done": 4,
+    "progressSegments": [
+      {
+        "percentage": 0.1,
+        "colorHex": "#10B981"
+      },
+      {
+        "percentage": 0.2,
+        "colorHex": "#FF9800"
+      },
+      {
+        "percentage": 0.3,
+        "colorHex": "#2196F3"
+      }
+    ]
+  },
+  {
+    "title": "Dhaka Waterfront Pavilion",
+    "initials": "DD",
+    "status": "Active",
+    "totalTasks": 9,
+    "percentage": 35,
+    "backlog": 2,
+    "inProgress": 3,
+    "review": 0,
+    "done": 4,
+    "progressSegments": [
+      {
+        "percentage": 0.5,
+        "colorHex": "#2196F3"
+      }
+    ]
+  }
+]

@@ -1,0 +1,120 @@
+{
+  "id": "1",
+  "title": "Gulshan Tower Complex",
+  "description": "25-story mixed-use tower in Gulshan-2 featuring commercial floors, luxury apartments, and rooftop amenities.",
+  "teamAvatars": [
+    { "initials": "KH", "color": "FFF37B24" },
+    { "initials": "AH", "color": "FF0F5A48" },
+    { "initials": "RA", "color": "FFA55EFC" },
+    { "initials": "CA", "color": "FFED4C8F" },
+    { "initials": "+1", "color": "FFF1F2F6", "textColor": "FF636E72" }
+  ],
+  "phase": {
+    "name": "Design & Approvals",
+    "percentage": 65
+  },
+  "tags": ["Mixed-Use", "High-Rise", "Commercial"],
+  "stats": {
+    "budgetUsed": 1.2,
+    "budgetTotal": 5.0,
+    "budgetCurrency": "B",
+    "progressPercentage": 24,
+    "tasksCompleted": 45,
+    "tasksTotal": 120
+  },
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Fire safety compliance audit",
+      "subtitle": "Ensure design meets BNBC fire safety codes",
+      "tags": [
+        { "label": "SAFETY", "color": "FFEF4444", "backgroundColor": "FFFEE2E2" },
+        { "label": "COMPLIANCE", "color": "FFEF4444", "backgroundColor": "FFFEE2E2" }
+      ],
+      "priority": "high",
+      "date": "MAR 16",
+      "assigneeInitials": "KH",
+      "assigneeColor": "FFF97316",
+      "status": "Backlog"
+    },
+    {
+      "id": "2",
+      "title": "Parking layout optimization",
+      "subtitle": "Redesign basement parking for 200+ vehicle capacity",
+      "tags": [
+        { "label": "ARCHITECTURAL", "color": "FFA855F7", "backgroundColor": "FFF3E8FF" }
+      ],
+      "priority": "medium",
+      "date": "MAR 7",
+      "assigneeInitials": "AH",
+      "assigneeColor": "FF059669",
+      "status": "In Progress"
+    },
+    {
+      "id": "3",
+      "title": "Foundation blueprint review",
+      "subtitle": "Review and approve foundation structural drawings",
+      "tags": [
+        { "label": "STRUCTURAL", "color": "FF3B82F6", "backgroundColor": "FFDBEAFE" }
+      ],
+      "priority": "high",
+      "date": "FEB 19",
+      "assigneeInitials": "RA",
+      "assigneeColor": "FFA855F7",
+      "status": "In Progress"
+    },
+    {
+      "id": "4",
+      "title": "Site Visit Dhanmondi",
+      "subtitle": "",
+      "tags": [],
+      "priority": "high",
+      "date": "2H",
+      "assigneeInitials": "TC",
+      "assigneeColor": "FF0EA5E9",
+      "status": "In Progress"
+    },
+    {
+      "id": "5",
+      "title": "Elevator shaft design",
+      "subtitle": "Finalize elevator shaft placement and structural integration",
+      "tags": [
+        { "label": "STRUCTURAL", "color": "FF3B82F6", "backgroundColor": "FFDBEAFE" },
+        { "label": "MECHANICAL", "color": "FFF97316", "backgroundColor": "FFFFEDD5" }
+      ],
+      "priority": "high",
+      "date": "MAR 1",
+      "assigneeInitials": "AH",
+      "assigneeColor": "FF059669",
+      "status": "Review"
+    },
+    {
+      "id": "6",
+      "title": "Facade material selection",
+      "subtitle": "Select exterior cladding materials and finishes",
+      "tags": [
+        { "label": "ARCHITECTURAL", "color": "FFA855F7", "backgroundColor": "FFF3E8FF" },
+        { "label": "MATERIALS", "color": "FF10B981", "backgroundColor": "FFD1FAE5" }
+      ],
+      "priority": "low",
+      "date": "MAR 22",
+      "assigneeInitials": "RA",
+      "assigneeColor": "FFA855F7",
+      "status": "Review"
+    },
+    {
+      "id": "7",
+      "title": "Structural load analysis",
+      "subtitle": "Complete load-bearing analysis for floors 1-10",
+      "tags": [
+        { "label": "STRUCTURAL", "color": "FF3B82F6", "backgroundColor": "FFDBEAFE" },
+        { "label": "ENGINEERING", "color": "FF06B6D4", "backgroundColor": "FFCFFAFE" }
+      ],
+      "priority": "high",
+      "date": "FEB 21",
+      "assigneeInitials": "FK",
+      "assigneeColor": "FFEF4444",
+      "status": "Done"
+    }
+  ]
+}

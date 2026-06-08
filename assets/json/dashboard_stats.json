@@ -1,0 +1,19 @@
+{
+  "completionPercentage": 0,
+  "myTasks": {
+    "count": 3,
+    "subtitle": "across 2 projects"
+  },
+  "inProgress": {
+    "count": 1,
+    "subtitle": "1 in review"
+  },
+  "completed": {
+    "count": 0,
+    "subtitle": "0% done"
+  },
+  "overdue": {
+    "count": 3,
+    "subtitle": "needs attention"
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "initial": "G",
+    "title": "Gulshan Tower Complex",
+    "progress": 0.65,
+    "status": "In Progress",
+    "taskCount": 24
+  },
+  {
+    "id": "2",
+    "initial": "D",
+    "title": "Dhaka Waterfront Park",
+    "progress": 0.32,
+    "status": "Planning",
+    "taskCount": 12
+  },
+  {
+    "id": "3",
+    "initial": "B",
+    "title": "Banani Commercial Hub",
+    "progress": 0.88,
+    "status": "Almost Done",
+    "taskCount": 45
+  },
+  {
+    "id": "4",
+    "initial": "M",
+    "title": "Mirpur Residential Area",
+    "progress": 0.15,
+    "status": "Starting",
+    "taskCount": 8
+  }
+]

@@ -1,0 +1,67 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.project
+.directory
+
+# IntelliJ Related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Visual Studio Code Related
+.vscode/
+
+# Flutter/Dart Related
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Android Related
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/key.properties
+**/android/studio_dhaka_app.iml
+**/android/.idea
+
+# iOS/macOS Related
+**/ios/.generated/
+**/ios/.tags*
+**/ios/Flutter/.flutter-plugins
+**/ios/Flutter/.flutter-plugins-dependencies
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Pods/
+**/ios/Runner.symkeys
+**/ios/Runner/GeneratedFiles/
+**/ios/DerivedData/
+*.xcworkspace/
+**/ios/.idea
+
+# Web Related
+**/web/index.html.d
+
+# Coverage
+coverage/
+
+# Log files
+*.log
+custom_lint.log
+
+# Secret / environment files
+.env*

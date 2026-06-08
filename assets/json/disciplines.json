@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Structural",
+    "count": 2,
+    "colorHex": "#3B82F6"
+  },
+  {
+    "name": "Materials",
+    "count": 1,
+    "colorHex": "#10B981"
+  },
+  {
+    "name": "Architectural",
+    "count": 1,
+    "colorHex": "#8B5CF6"
+  },
+  {
+    "name": "Mechanical",
+    "count": 1,
+    "colorHex": "#F97316"
+  }
+]
